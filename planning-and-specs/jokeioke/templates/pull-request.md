@@ -1,6 +1,6 @@
 # The Pull Request Template
 
-> Jokeioke’s pull request template, copied exactly as it was on 10 December 2026. Source: Jokeioke’s `.github/PULL_REQUEST_TEMPLATE.md`.
+> Jokeioke’s pull request template, copied exactly as it was on 10 December 2026. Source: Jokeioke’s `PULL_REQUEST_TEMPLATE.md`.
 
 ~~~~markdown
 <!--- Provide a general summary of your changes in the Title above -->
